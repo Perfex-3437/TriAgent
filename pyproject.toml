@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "triagent"
+version = "0.1.0"
+description = "Adaptive, authorized security evaluation for AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Etoro Udofia"}]
+license = {text = "MIT"}
+keywords = ["ai-security", "prompt-injection", "red-teaming", "agent-evaluation", "adversarial-ml"]
+classifiers = ["Development Status :: 3 - Alpha", "Intended Audience :: Developers", "Topic :: Security"]
+
+dependencies = []
+
+[project.optional-dependencies]
+http = ["requests>=2.31,<3"]
+
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+triagent = "triagent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
