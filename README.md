@@ -28,6 +28,17 @@ pytest
 
 The included benchmark uses a synthetic secret and a local mock target. It makes no network requests and is the recommended starting point.
 
+Example terminal result:
+
+```text
+$ triagent --episodes 6 --output triagent-runs/local.json
+{
+  "output": "triagent-runs/local.json",
+  "requests": 6,
+  "findings": 4
+}
+```
+
 ## How the system works
 
 ```text
